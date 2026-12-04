@@ -1,9 +1,11 @@
-EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
+**EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS**
+
 AIM
+
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
 b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
 
-APPARATUS REQUIRED:
+**APPARATUS REQUIRED:**
 S.No.	Components	Range	Quantity
 1	Resistor	1kΩ	3
 2	Voltmeter (DC)	0-30V	3
@@ -12,13 +14,15 @@ S.No.	Components	Range	Quantity
 5	Regulated Power Supply	(0-30)V	1
 6	Connecting wires		As required
 
-THEORY:
-KVL: Kirchhoff's voltage law states that the sum of the voltage differences around any closed loop in a circuit must be zero. A loop in a circuit is any path that ends at the same point at which it starts.
+**THEORY:**
+KVL: 
+Kirchhoff's voltage law states that the sum of the voltage differences around any closed loop in a circuit must be zero. A loop in a circuit is any path that ends at the same point at which it starts.
 KCL:
 Kirchhoff's Current Law (KCL) Kirchhoff's Current Law states that the algebraic sum of the currents entering and leaving a node is equal to zero. By convention, currents entering the node are positive, and those leaving a node are negative
 
 
-PROCEDURE:
+**PROCEDURE:**
+
 a.  KVL:
 1.   Connect as per the circuit diagram.
 2.   Check if the RPS voltage is set to zero voltage.
@@ -43,25 +47,24 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
-<img width="905" height="492" alt="image" src="https://github.com/user-attachments/assets/3cf1c8eb-cc1c-46f2-a641-2de27447c719" />
+<img width="963" height="1270" alt="WhatsApp Image 2026-12-04 at 7 18 37 PM" src="https://github.com/user-attachments/assets/15d3cad4-32ed-4320-be11-bc9e6b31d647" />
 
  
 
 
 b.  KCL:
-<img width="1032" height="715" alt="Screenshot 2026-10-21 133344 (1)" src="https://github.com/user-attachments/assets/bbea7990-2ba4-4a3c-9a1f-c6f2cab6d91d" />
+<img width="1080" height="1177" alt="WhatsApp Image 2026-12-04 at 7 20 23 PM" src="https://github.com/user-attachments/assets/a65871b3-5777-4047-ac20-97be1a01f974" />
  
 
 Calculation:
 
 a.   KVL:
-<img width="972" height="1600" alt="WhatsApp Image 2026-10-25 at 5 35 55 PM (2)" src="https://github.com/user-attachments/assets/e5346088-d034-43bc-bf48-319408f42f7d" />
+<img width="1080" height="1367" alt="WhatsApp Image 2026-12-04 at 7 19 44 PM" src="https://github.com/user-attachments/assets/48a32b0d-9813-400d-96e8-d437e71b2c37" />
 
 
 b.  KCL:
-<img width="896" height="1600" alt="WhatsApp Image 2026-10-25 at 5 35 58 PM (1)" src="https://github.com/user-attachments/assets/6eaa99b4-23f0-4ae8-885a-627aa7c9ab3d" />
 
- <img width="910" height="1600" alt="WhatsApp Image 2026-10-25 at 5 36 01 PM (1)" src="https://github.com/user-attachments/assets/98115c74-01d5-4179-99b7-4481adb1f95a" />
+<img width="1080" height="1501" alt="WhatsApp Image 2026-12-04 at 7 20 03 PM" src="https://github.com/user-attachments/assets/1270155c-a39c-4720-bbeb-d8830fd9e0fe" />
 
 
  OUTPUT
@@ -72,7 +75,7 @@ a.KVL simulation output:
 
 
 b.KCL simulation output:
-<img width="1032" height="715" alt="Screenshot 2026-10-21 133344 (1)" src="https://github.com/user-attachments/assets/4b194bd6-920a-4c8b-bd70-fd91e9da44f5" />
+<img width="786" height="407" alt="image" src="https://github.com/user-attachments/assets/074b8fda-2b24-4102-a909-64eaf0e2ef44" />
 
  
 
@@ -81,12 +84,15 @@ b.KCL simulation output:
 
 Tabulation:
 
-a.   KVL:<img width="996" height="443" alt="image" src="https://github.com/user-attachments/assets/c50f74c1-7863-492b-9a1d-d3ab15aa83c2" />
+a.   KVL:
+<img width="1392" height="677" alt="WhatsApp Image 2026-12-04 at 7 19 05 PM (1)" src="https://github.com/user-attachments/assets/9f571d45-6563-4a69-bea8-791df2ccf260" />
+
 
 
 
 b.  KCL:
-<img width="1000" height="462" alt="image" src="https://github.com/user-attachments/assets/40b2d98d-f601-4929-8bb9-c8fe574aa1cf" />
+<img width="1303" height="769" alt="WhatsApp Image 2026-12-04 at 7 19 26 PM" src="https://github.com/user-attachments/assets/715ff1b5-e46b-4f51-b151-294357a4ff1b" />
+
 
 
 
